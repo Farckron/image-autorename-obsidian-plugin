@@ -1,0 +1,6 @@
+{
+  "mode": "same-folder",
+  "customFolder": "Attachments",
+  "filenameTemplate": "{folderName}-{fileName}-{index}",
+  "insertAsWikiEmbed": true
+}

@@ -1,0 +1,10 @@
+{
+  "id": "foldername-image-autoname",
+  "name": "Foldername Image Auto-Name",
+  "version": "1.0.1",
+  "minAppVersion": "1.4.0",
+  "description": "Auto-name pasted and dropped images using customizable templates with safe collision handling.",
+  "author": "Serhii V",
+  "authorUrl": "https://github.com/Farckron/image-autorename-obsidian-plugin",
+  "isDesktopOnly": false
+}
